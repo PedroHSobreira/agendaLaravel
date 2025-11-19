@@ -14,12 +14,18 @@
                 @foreach ($ids as $id)
                 <tr>
                     <td scope="row">{{$id->id}}</td>
-                    <td scope="row">{{$id->dataEveto}}</td>
+                    <td scope="row">{{$id->dataEvento}}</td>
                     <td scope="row">{{$id->descricao}}</td>
-                    <td>logo = Bootstrap</td>
+                    <td>
+                        <a class="btn btn-primary" href="/editar/{{$id->id}}">
+                            <i class="bi bi-pencil-fill"></i>
+                        </a>
+                    </td>
                 <tr>
                 @endforeach
             </tbody>
         </table>
+
+        <a class="btn btn-primary" href="../">Voltar</a>
     </div>
 </x-layout>
